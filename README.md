@@ -73,10 +73,10 @@ Cada conceito traz `system`, `code`, `display` e `version`, prontos para um
 
 ## Acesso e limites
 
-Use uma chave de organização (`sk_voa_`) ou de membro (`sk_user_`), com escopo
+Configure em `TERMINOLOGIA_KEY` uma chave de produto (`sk_voa_`) com escopo
 `terminology:read`, criada no [console](https://tiss-api.voa.health/org).
-Configure-a em `TERMINOLOGIA_KEY`. O MCP hospedado em
-`https://api.voa.health/mcp/terminology/` aceita `Authorization: Bearer <chave>`
+O MCP hospedado em `https://api.voa.health/mcp/terminology/` aceita
+`Authorization: Bearer` com essa chave ou com uma chave de membro (`sk_user_`),
 ou OAuth.
 
 A cota diária por organização é compartilhada entre Terminologia, RNDS e SNCR,
@@ -188,7 +188,7 @@ disponibilidade no diretório.
 
 | Variável | Uso |
 | --- | --- |
-| `TERMINOLOGIA_KEY` | Chave `sk_voa_` da organização ou `sk_user_` de membro, com escopo `terminology:read`; chaves `sk_tiss_` com esse escopo também valem. |
+| `TERMINOLOGIA_KEY` | Chave de produto `sk_voa_` ou `sk_tiss_`, com escopo `terminology:read`. |
 | `TERMINOLOGIA_URL` | Endpoint FHIR; o padrão é `https://terminologia.voa.health/api/v2/terminology/fhir`. |
 
 Os argumentos `api_key` e `base_url` de `Terminologia` têm precedência sobre as
