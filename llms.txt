@@ -16,10 +16,10 @@ Ferramentas MCP: `terminologia_buscar`, `terminologia_lookup`,
 
 ## Acesso e limites
 
-Chaves `sk_voa_` (organização) e `sk_user_` (membro), com escopo
-`terminology:read`, são criadas em https://tiss-api.voa.health/org e configuradas
-em `TERMINOLOGIA_KEY`. O MCP hospedado https://api.voa.health/mcp/terminology/
-aceita `Authorization: Bearer <chave>` ou OAuth.
+A chave de produto `sk_voa_`, com escopo `terminology:read`, é criada em
+https://tiss-api.voa.health/org e configurada em `TERMINOLOGIA_KEY`. O MCP
+hospedado https://api.voa.health/mcp/terminology/ aceita `Authorization: Bearer`
+com essa chave ou com uma chave de membro (`sk_user_`), ou OAuth.
 A cota diária por organização é compartilhada entre Terminologia, RNDS e SNCR,
 por chave e OAuth: 1.000 com login, 10.000 para organizações verificadas;
 organizações pessoais Pro/Trial/Ultra não têm limite.
